@@ -1,8 +1,16 @@
-## I'm Matthew M.Eng
+## I'm Matthew M.Eng.
 
-Control Engineering, Focusing in Control, Robotics and Autonomous System <br>
-Underwater Robotics enthusiast <br>
-Afiliate witth Institut Teknologi Bandung <br>
+Control Engineering and Robotics <br>
+Focus in Underwater Robotics implementation and development for Underwater Mapping and Perception <br>
+<p align="center">
+  <img src="/docs/img/asepp.jpg" alt="ROV_0" height="300">
+  <img src="/docs/img/supri.jpg" alt="ROV_1" height="300">
+</p>
+
+Afiliated witth Institut Teknologi Bandung, Indonesia [DEEP-UNDER](https://deep-under-rov.github.io/) ROV Team <br>
+<p align="center">
+  <img src="/docs/img/on_deck.jpg" alt="Team_Photo" width="400">
+</p>
 
 
 ## 🌐 Socials:
