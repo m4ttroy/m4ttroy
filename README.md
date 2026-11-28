@@ -1,16 +1,21 @@
 ## I'm Matthew M.Eng.
 
-Control Engineering and Robotics <br>
-Focus in Underwater Robotics implementation and development for Underwater Mapping and Perception <br>
+Master Degree in Control Engineering and Robotics. <br>
+Focus in development and implementation of underwater robotics for underwater mapping and perception. <br>
 <p align="center">
-  <img src="/docs/img/asepp.jpg" alt="ROV_0" height="300">
-  <img src="/docs/img/supri.jpg" alt="ROV_1" height="300">
+  <img src="docs/img/asepp.jpg" alt="ROV_0" height="220">
+  <img src="docs/img/supri.jpg" alt="ROV_1" height="220" style="transform: scaleX(-1);">
 </p>
 
-Afiliated witth Institut Teknologi Bandung, Indonesia [DEEP-UNDER](https://deep-under-rov.github.io/) ROV Team <br>
+Afiliated with the [DEEP-UNDER ROV](https://deep-under-rov.github.io/) Team from Institut Teknologi Bandung, Indonesia <br>
 <p align="center">
-  <img src="/docs/img/on_deck.jpg" alt="Team_Photo" width="400">
+  <img src="docs/img/on_deck.jpg" alt="Team_Photo" width="350">
 </p>
+
+Check my repository work:
+1. [Stereo-enhanced Image-based Visual Servoing](https://github.com/DEEP-UNDER-ROV/IBVS_Observer-based_Controller/tree/ASEPP)
+2. [Stereo-enhanced IBVS with UKF Estimator](https://github.com/DEEP-UNDER-ROV/IBVS_Observer-based_Controller/tree/FIFISH_V2)
+3. [Obstacle-avoidance Control](https://github.com/m4ttroy/obstacle_avoidance)
 
 
 ## 🌐 Socials:
