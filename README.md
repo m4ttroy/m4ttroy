@@ -13,9 +13,12 @@ Afiliated with the [DEEP-UNDER ROV](https://deep-under-rov.github.io/) Team from
 </p>
 
 Check my repository work:
-1. [Stereo-enhanced Image-based Visual Servoing](https://github.com/DEEP-UNDER-ROV/IBVS_Observer-based_Controller/tree/ASEPP)
-2. [Stereo-enhanced IBVS with UKF Estimator](https://github.com/DEEP-UNDER-ROV/IBVS_Observer-based_Controller/tree/FIFISH_V2)
-3. [Obstacle-avoidance Control](https://github.com/m4ttroy/obstacle_avoidance)
+* [Stereo-enhanced Image-based Visual Servoing](https://github.com/DEEP-UNDER-ROV/IBVS_Observer-based_Controller/tree/ASEPP)
+* [Stereo-enhanced IBVS with UKF Estimator](https://github.com/DEEP-UNDER-ROV/IBVS_Observer-based_Controller/tree/FIFISH_V2)
+* [Obstacle-avoidance Control](https://github.com/m4ttroy/obstacle_avoidance)
+
+Ongoing work :
+* [Cooperative-control of Underwater Robotics](https://github.com/m4ttroy/romv)
 
 
 ## 🌐 Socials:
